@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<style>
+ text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+ .lbl{font-size:14px;font-weight:700;fill:#1d1b18}
+ .sub{font-size:11px;font-weight:600;fill:#6f6961}
+ .cap{font-size:12px;font-weight:600;fill:#6f6961}
+ @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+ .health{animation:blink 2s ease-in-out infinite}
+ @keyframes popin{0%,10%{opacity:0;transform:scale(.8)}20%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+ .pop{animation:popin 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes dashmove{to{stroke-dashoffset:-24}}
+ .dashanim{stroke-dasharray:7 5;animation:dashmove 1.2s linear infinite}
+</style>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#faf3e9"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1d1b18" stroke-opacity="0.05"/></pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1d1b18"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2f8f40"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#d0683a"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" fill="url(#hatch)"/><rect x="36" y="44" width="728" height="306" rx="14" fill="#5a43a6" fill-opacity="0.09" stroke="#5a43a6" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="52" y="68" font-size="13.5" font-weight="800" fill="#5a43a6">Pod · my-nginx — inside your exec session</text><g><rect x="625.5" y="61" width="69" height="22" rx="11" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="660" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#245c2f">Running</text></g><rect x="60" y="96" width="310" height="118" rx="10" fill="#1d1b18" stroke="#1d1b18" stroke-width="1.6"/>
+<circle cx="75" cy="110" r="4" fill="#e5534b"/><circle cx="89" cy="110" r="4" fill="#e8a33a"/><circle cx="103" cy="110" r="4" fill="#7fc278"/><text x="73" y="136" font-size="11.5" font-weight="700" fill="#ffb454">root@my-nginx:/# nginx -v</text><text x="73" y="155" font-size="11.5" font-weight="500" fill="#9be29b">nginx version: nginx/1.27.x ✓</text><text x="73" y="174" font-size="11.5" font-weight="500" fill="#e9f5e3">$ ls  →  bin etc usr var</text><text x="73" y="193" font-size="11.5" font-weight="500" fill="#e9f5e3">$ ps aux  →  master + worker</text><text x="73" y="212" font-size="11.5" font-weight="500" fill="#9aa0b8">$ exit   # leave when done</text><ellipse cx="470" cy="216" rx="20" ry="5" fill="#1d1b18" opacity="0.10"/>
+<circle cx="470" cy="154" r="12" fill="#fcdcbd" stroke="#1d1b18" stroke-width="1.6"/>
+<path d="M454 212 v-26 a16 13 0 0 1 32 0 v26 z" fill="#7fc278" stroke="#1d1b18" stroke-width="1.6"/><g><rect x="393.5" y="221" width="153" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="470" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">you, inside the Pod</text></g><rect x="60" y="262" width="215" height="80" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.6"/><text x="72" y="283" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8b847a">LS — WHAT'S HERE</text><text x="72" y="304" font-size="11.5" fill="#34302b">bin  etc  home  usr</text><text x="72" y="322" font-size="11.5" fill="#34302b">var  docker-entrypoint.sh</text><rect x="292" y="262" width="215" height="80" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.6"/><text x="304" y="283" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8b847a">PS AUX — WHAT'S RUNNING</text><text x="304" y="304" font-size="11.5" fill="#34302b">nginx: master process</text><text x="304" y="322" font-size="11.5" fill="#34302b">nginx: worker process</text><rect x="524" y="262" width="215" height="80" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.6"/><text x="536" y="283" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8b847a">LS /ETC/NGINX/</text><text x="536" y="304" font-size="11.5" fill="#34302b">nginx.conf   mime.types</text><text x="536" y="322" font-size="11.5" fill="#34302b">conf.d/</text><path d="M650 350 C 622 372, 594 380, 568 386" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrR)"/><circle r="4" fill="#d0683a" stroke="#1d1b18" stroke-width="1"><animateMotion dur="1.8s" begin="0.00s" repeatCount="indefinite" path="M650 350 C 622 372, 594 380, 568 386"/></circle><g><rect x="-24" y="-11" width="48" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="0" y="4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">exit</text></g><g><rect x="239.5" y="385" width="321" height="22" rx="11" fill="#fdeeda" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="400" y="400" text-anchor="middle" font-size="11.5" font-weight="700" fill="#74391a">back on your host · the Pod keeps running ✓</text></g></svg>

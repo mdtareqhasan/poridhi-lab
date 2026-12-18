@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<style>
+ text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+ .lbl{font-size:14px;font-weight:700;fill:#1d1b18}
+ .sub{font-size:11px;font-weight:600;fill:#6f6961}
+ .cap{font-size:12px;font-weight:600;fill:#6f6961}
+ @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+ .health{animation:blink 2s ease-in-out infinite}
+ @keyframes popin{0%,10%{opacity:0;transform:scale(.8)}20%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+ .pop{animation:popin 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes dashmove{to{stroke-dashoffset:-24}}
+ .dashanim{stroke-dasharray:7 5;animation:dashmove 1.2s linear infinite}
+</style>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#faf3e9"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1d1b18" stroke-opacity="0.05"/></pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1d1b18"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2f8f40"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#d0683a"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" fill="url(#hatch)"/><rect x="30" y="76" width="246" height="204" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.6"/><text x="42" y="97" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8b847a">MY-POD.YAML — EDITOR</text><text x="42" y="118" font-size="11.5" fill="#34302b">apiVersion: v1</text><text x="42" y="136" font-size="11.5" fill="#34302b">kind: Pod</text><text x="42" y="154" font-size="11.5" fill="#34302b">metadata:</text><text x="42" y="172" font-size="11.5" fill="#34302b">  name: my-nginx</text><text x="42" y="190" font-size="11.5" fill="#34302b">spec:</text><text x="42" y="208" font-size="11.5" fill="#34302b">  containers:</text><text x="42" y="226" font-size="11.5" fill="#34302b">  - name: nginx</text><text x="42" y="244" font-size="11.5" fill="#34302b">    image: nginx:latest</text><text x="42" y="262" font-size="11.5" fill="#34302b">    ports:</text><text x="42" y="280" font-size="11.5" fill="#34302b">    - containerPort: 80</text><g><rect x="59" y="297" width="202" height="22" rx="11" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="160" y="312" text-anchor="middle" font-size="11.5" font-weight="700" fill="#245c2f">saved in git · versioned ✓</text></g><ellipse cx="60" cy="396" rx="20" ry="5" fill="#1d1b18" opacity="0.10"/>
+<circle cx="60" cy="334" r="12" fill="#fcdcbd" stroke="#1d1b18" stroke-width="1.6"/>
+<path d="M44 392 v-26 a16 13 0 0 1 32 0 v26 z" fill="#7fc278" stroke="#1d1b18" stroke-width="1.6"/><rect x="330" y="70" width="225" height="84" rx="10" fill="#1d1b18" stroke="#1d1b18" stroke-width="1.6"/>
+<circle cx="345" cy="84" r="4" fill="#e5534b"/><circle cx="359" cy="84" r="4" fill="#e8a33a"/><circle cx="373" cy="84" r="4" fill="#7fc278"/><text x="343" y="110" font-size="11.5" font-weight="700" fill="#e9f5e3">$ kubectl apply -f</text><text x="343" y="129" font-size="11.5" font-weight="700" fill="#ffd479">my-pod.yaml</text><text x="343" y="148" font-size="11.5" font-weight="500" fill="#9be29b">pod/my-nginx created</text><path d="M276 132 C 300 132, 302 108, 330 106" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arr)"/><circle r="4" fill="#7fc278" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2s" begin="0.00s" repeatCount="indefinite" path="M276 132 C 300 132, 302 108, 330 106"/></circle><g><rect x="275.5" y="107" width="55" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="303" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">apply</text></g><ellipse cx="435" cy="257" rx="86.8" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="360,172 375,157 515,157 500,172" fill="#d6e5f6" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="500,172 515,157 515,233 500,248" fill="#5b9fe0" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="360" y="172" width="140" height="76" rx="3" fill="#a9c5e8" stroke="#1d1b18" stroke-width="1.6"/><text x="430" y="211" text-anchor="middle" class="lbl">API Server</text><text x="430" y="227" text-anchor="middle" class="sub">control plane</text><path d="M442 156 L 442 166" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arr)"/><circle r="4" fill="#7fc278" stroke="#1d1b18" stroke-width="1"><animateMotion dur="1.2s" begin="0.00s" repeatCount="indefinite" path="M442 156 L 442 166"/></circle><path d="M518 203 L 586 203" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrG)"/><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M518 203 L 586 203"/></circle><g><rect x="517.5" y="175" width="69" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="552" y="190" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">creates</text></g><g class="pop"><ellipse cx="669.6666666666666" cy="258.4" rx="93" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="590,170 604,156 754,156 740,170" fill="#e7ddf5" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="740,170 754,156 754,236 740,250" fill="#9d88c9" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="590" y="170" width="150" height="80" rx="3" fill="#cbb8e8" stroke="#1d1b18" stroke-width="1.6"/><text x="665" y="211" text-anchor="middle" class="lbl">my-nginx</text><text x="665" y="227" text-anchor="middle" class="sub">nginx · :80</text><rect x="611" y="130" width="137" height="21" rx="10" fill="#fbe5bd" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="679.5" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#6b3f05">ContainerCreating</text></g><text x="400" y="418" text-anchor="middle" class="cap">Declarative: write the Pod once in YAML, apply it anywhere — versioned in git.</text></svg>

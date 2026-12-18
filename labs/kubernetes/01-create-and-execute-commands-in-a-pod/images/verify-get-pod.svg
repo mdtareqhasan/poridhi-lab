@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<style>
+ text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+ .lbl{font-size:14px;font-weight:700;fill:#1d1b18}
+ .sub{font-size:11px;font-weight:600;fill:#6f6961}
+ .cap{font-size:12px;font-weight:600;fill:#6f6961}
+ @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+ .health{animation:blink 2s ease-in-out infinite}
+ @keyframes popin{0%,10%{opacity:0;transform:scale(.8)}20%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+ .pop{animation:popin 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes dashmove{to{stroke-dashoffset:-24}}
+ .dashanim{stroke-dasharray:7 5;animation:dashmove 1.2s linear infinite}
+</style>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#faf3e9"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1d1b18" stroke-opacity="0.05"/></pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1d1b18"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2f8f40"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#d0683a"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" fill="url(#hatch)"/><rect x="36" y="76" width="284" height="128" rx="10" fill="#1d1b18" stroke="#1d1b18" stroke-width="1.6"/>
+<circle cx="51" cy="90" r="4" fill="#e5534b"/><circle cx="65" cy="90" r="4" fill="#e8a33a"/><circle cx="79" cy="90" r="4" fill="#7fc278"/><text x="49" y="116" font-size="11.5" font-weight="700" fill="#e9f5e3">$ kubectl get pod</text><text x="49" y="135" font-size="11.5" font-weight="500" fill="#9aa0b8">NAME       READY   STATUS</text><text x="49" y="154" font-size="11.5" font-weight="500" fill="#9be29b">my-nginx   1/1     Running</text><text x="49" y="173" font-size="11.5" font-weight="500" fill="#9aa0b8">RESTARTS 0 · AGE 12s</text><ellipse cx="474.6666666666667" cy="190.4" rx="99.2" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="390,98 404,84 564,84 550,98" fill="#e7ddf5" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="550,98 564,84 564,168 550,182" fill="#9d88c9" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="390" y="98" width="160" height="84" rx="3" fill="#cbb8e8" stroke="#1d1b18" stroke-width="1.6"/><text x="470" y="141" text-anchor="middle" class="lbl">my-nginx</text><text x="470" y="157" text-anchor="middle" class="sub">nginx · :80</text><rect x="491" y="58" width="67" height="21" rx="10" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="524.5" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#245c2f">Running</text><circle class="health" cx="530" cy="112" r="6" fill="#4caf50" stroke="#1d1b18" stroke-width="1.3"/><path d="M320 140 L 386 140" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arr)"/><circle r="4" fill="#7fc278" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M320 140 L 386 140"/></circle><g><rect x="313.5" y="109" width="69" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="348" y="124" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">status?</text></g><rect x="610" y="52" width="164" height="92" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.8"/>
+<circle cx="624" cy="66" r="3.5" fill="#e5534b"/><circle cx="636" cy="66" r="3.5" fill="#e8a33a"/><circle cx="648" cy="66" r="3.5" fill="#7fc278"/>
+<text x="662" y="70" font-size="11" fill="#34302b">yoursite.com</text>
+<line x1="622" y1="80" x2="762" y2="80" stroke="#ddd3c5" stroke-width="1.5"/><text x="622" y="102" font-size="13" font-weight="700" fill="#1d1b18">Welcome!</text><text x="622" y="132" font-size="11.5" font-weight="700" fill="#245c2f">page loads ✓</text><path d="M562 122 C 586 108, 596 104, 608 102" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrG)"/><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2s" begin="0.00s" repeatCount="indefinite" path="M562 122 C 586 108, 596 104, 608 102"/></circle><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2s" begin="-1.00s" repeatCount="indefinite" path="M562 122 C 586 108, 596 104, 608 102"/></circle><g><rect x="162" y="309" width="216" height="22" rx="11" fill="#fbe5bd" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="270" y="324" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b3f05">1st look · ContainerCreating</text></g><path d="M402 320 L 444 320" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arr)"/><circle r="4" fill="#e8a33a" stroke="#1d1b18" stroke-width="1"><animateMotion dur="1.4s" begin="0.00s" repeatCount="indefinite" path="M402 320 L 444 320"/></circle><g class="pop"><g><rect x="459" y="309" width="202" height="22" rx="11" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="560" y="324" text-anchor="middle" font-size="11.5" font-weight="700" fill="#245c2f">2nd look · Running · 1/1 ✓</text></g></g><text x="400" y="418" text-anchor="middle" class="cap">Judge on the second look — READY 1/1 + STATUS Running means healthy.</text></svg>

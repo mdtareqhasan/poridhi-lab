@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<style>
+ text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+ .lbl{font-size:14px;font-weight:700;fill:#1d1b18}
+ .sub{font-size:11px;font-weight:600;fill:#6f6961}
+ .cap{font-size:12px;font-weight:600;fill:#6f6961}
+ @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+ .health{animation:blink 2s ease-in-out infinite}
+ @keyframes popin{0%,10%{opacity:0;transform:scale(.8)}20%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+ .pop{animation:popin 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes dashmove{to{stroke-dashoffset:-24}}
+ .dashanim{stroke-dasharray:7 5;animation:dashmove 1.2s linear infinite}
+</style>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#faf3e9"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1d1b18" stroke-opacity="0.05"/></pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1d1b18"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2f8f40"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#d0683a"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" fill="url(#hatch)"/><rect x="22" y="118" width="158" height="94" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.8"/>
+<circle cx="36" cy="132" r="3.5" fill="#e5534b"/><circle cx="48" cy="132" r="3.5" fill="#e8a33a"/><circle cx="60" cy="132" r="3.5" fill="#7fc278"/>
+<text x="74" y="136" font-size="11" fill="#34302b">yoursite.com</text>
+<line x1="34" y1="146" x2="168" y2="146" stroke="#ddd3c5" stroke-width="1.5"/><text x="34" y="168" font-size="13" font-weight="700" fill="#1d1b18">Welcome!</text><line x1="78" y1="212" x2="78" y2="280" stroke="#8b847a" stroke-width="2" stroke-dasharray="2 6"/><ellipse cx="78" cy="356" rx="20" ry="5" fill="#1d1b18" opacity="0.10"/>
+<circle cx="78" cy="294" r="12" fill="#fcdcbd" stroke="#1d1b18" stroke-width="1.6"/>
+<path d="M62 352 v-26 a16 13 0 0 1 32 0 v26 z" fill="#7fc278" stroke="#1d1b18" stroke-width="1.6"/><g><rect x="36.5" y="363" width="83" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="78" y="378" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">a visitor</text></g><rect x="205" y="30" width="565" height="330" rx="14" fill="#d0683a" fill-opacity="0.09" stroke="#d0683a" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="221" y="54" font-size="13.5" font-weight="800" fill="#d0683a">Cluster</text><rect x="235" y="70" width="505" height="260" rx="14" fill="#2f8f40" fill-opacity="0.09" stroke="#2f8f40" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="251" y="94" font-size="13.5" font-weight="800" fill="#2f8f40">Worker node</text><rect x="300" y="120" width="360" height="150" rx="14" fill="#5a43a6" fill-opacity="0.09" stroke="#5a43a6" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="316" y="144" font-size="13.5" font-weight="800" fill="#5a43a6">Pod · my-nginx</text><ellipse cx="394.3333333333333" cy="244.8" rx="80.6" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="325,173 338,160 468,160 455,173" fill="#d6e5f6" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="455,173 468,160 468,224 455,237" fill="#5b9fe0" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="325" y="173" width="130" height="64" rx="3" fill="#a9c5e8" stroke="#1d1b18" stroke-width="1.6"/><text x="390" y="206" text-anchor="middle" class="lbl">nginx</text><text x="390" y="222" text-anchor="middle" class="sub">container · :80</text><ellipse cx="564.3333333333334" cy="244.8" rx="80.6" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="495,173 508,160 638,160 625,173" fill="#d6e5f6" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="625,173 638,160 638,224 625,237" fill="#5b9fe0" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="495" y="173" width="130" height="64" rx="3" fill="#a9c5e8" stroke="#1d1b18" stroke-width="1.6"/><text x="560" y="206" text-anchor="middle" class="lbl">sidecar</text><text x="560" y="222" text-anchor="middle" class="sub">container · logs</text><g><rect x="306.5" y="155" width="167" height="22" rx="11" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="390" y="170" text-anchor="middle" font-size="11.5" font-weight="700" fill="#245c2f">serves yoursite.com ✓</text></g><path d="M180 160 C 248 108, 292 150, 320 196" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arr)"/><circle r="4" fill="#7fc278" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" path="M180 160 C 248 108, 292 150, 320 196"/></circle><circle r="4" fill="#7fc278" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="-1.30s" repeatCount="indefinite" path="M180 160 C 248 108, 292 150, 320 196"/></circle><g><rect x="144" y="111" width="202" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="245" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">GET / · opens yoursite.com</text></g><path d="M322 234 C 262 278, 218 232, 184 198" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrG)"/><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" path="M322 234 C 262 278, 218 232, 184 198"/></circle><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="-1.30s" repeatCount="indefinite" path="M322 234 C 262 278, 218 232, 184 198"/></circle><g><rect x="179.5" y="247" width="111" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="235" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">page served ✓</text></g><path d="M458 205 L 492 205" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrG)"/><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" path="M458 205 L 492 205"/></circle><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="1.6s" begin="-0.80s" repeatCount="indefinite" path="M458 205 L 492 205"/></circle><g><rect x="262" y="289" width="146" height="22" rx="11" fill="#e7e9f5" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="335" y="304" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3c2b72">network: localhost</text></g><g><rect x="417.5" y="289" width="125" height="22" rx="11" fill="#e7e9f5" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="480" y="304" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3c2b72">storage: shared</text></g><g><rect x="553.5" y="289" width="153" height="22" rx="11" fill="#e7e9f5" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="630" y="304" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3c2b72">lifecycle: together</text></g><text x="400" y="418" text-anchor="middle" class="cap">Pod = house · containers = rooms · a visitor only ever reaches the Pod.</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<style>
+ text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+ .lbl{font-size:14px;font-weight:700;fill:#1d1b18}
+ .sub{font-size:11px;font-weight:600;fill:#6f6961}
+ .cap{font-size:12px;font-weight:600;fill:#6f6961}
+ @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+ .health{animation:blink 2s ease-in-out infinite}
+ @keyframes popin{0%,10%{opacity:0;transform:scale(.8)}20%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+ .pop{animation:popin 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes dashmove{to{stroke-dashoffset:-24}}
+ .dashanim{stroke-dasharray:7 5;animation:dashmove 1.2s linear infinite}
+</style>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#faf3e9"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1d1b18" stroke-opacity="0.05"/></pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1d1b18"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2f8f40"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#d0683a"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" fill="url(#hatch)"/><rect x="30" y="56" width="170" height="88" rx="10" fill="#fffdf8" stroke="#1d1b18" stroke-width="1.8"/>
+<circle cx="44" cy="70" r="3.5" fill="#e5534b"/><circle cx="56" cy="70" r="3.5" fill="#e8a33a"/><circle cx="68" cy="70" r="3.5" fill="#7fc278"/>
+<text x="82" y="74" font-size="11" fill="#34302b">yoursite.com</text>
+<line x1="42" y1="84" x2="188" y2="84" stroke="#ddd3c5" stroke-width="1.5"/><text x="42" y="106" font-size="13" font-weight="700" fill="#1d1b18">Welcome!</text><rect x="30" y="240" width="215" height="112" rx="10" fill="#1d1b18" stroke="#1d1b18" stroke-width="1.6"/>
+<circle cx="45" cy="254" r="4" fill="#e5534b"/><circle cx="59" cy="254" r="4" fill="#e8a33a"/><circle cx="73" cy="254" r="4" fill="#7fc278"/><text x="43" y="280" font-size="11.5" font-weight="700" fill="#e9f5e3">$ kubectl exec -it</text><text x="43" y="299" font-size="11.5" font-weight="700" fill="#ffd479">my-nginx -- /bin/sh</text><text x="43" y="318" font-size="11.5" font-weight="500" fill="#8fd0ff"># not on your host anymore ↓</text><rect x="350" y="60" width="420" height="290" rx="14" fill="#5a43a6" fill-opacity="0.09" stroke="#5a43a6" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="366" y="84" font-size="13.5" font-weight="800" fill="#5a43a6">Pod · my-nginx</text><ellipse cx="449.3333333333333" cy="228.8" rx="86.8" ry="8" fill="#1d1b18" opacity="0.10"/>
+<polygon points="375,149 388,136 528,136 515,149" fill="#d6e5f6" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="515,149 528,136 528,208 515,221" fill="#5b9fe0" stroke="#1d1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="375" y="149" width="140" height="72" rx="3" fill="#a9c5e8" stroke="#1d1b18" stroke-width="1.6"/><text x="445" y="186" text-anchor="middle" class="lbl">nginx</text><text x="445" y="202" text-anchor="middle" class="sub">container · :80</text><g><rect x="410.5" y="107" width="69" height="22" rx="11" fill="#dcefd2" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="445" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#245c2f">Running</text></g><circle class="health" cx="508" cy="140" r="6" fill="#4caf50" stroke="#1d1b18" stroke-width="1.3"/><rect x="545" y="180" width="205" height="96" rx="10" fill="#1d1b18" stroke="#1d1b18" stroke-width="1.6"/>
+<circle cx="560" cy="194" r="4" fill="#e5534b"/><circle cx="574" cy="194" r="4" fill="#e8a33a"/><circle cx="588" cy="194" r="4" fill="#7fc278"/><text x="558" y="220" font-size="11.5" font-weight="700" fill="#ffb454">root@my-nginx:/#</text><text x="558" y="239" font-size="11.5" font-weight="500" fill="#9be29b">you are inside ✓</text><text x="558" y="258" font-size="11.5" font-weight="500" fill="#8fd0ff">nginx -v · ls · ps aux</text><path d="M200 100 C 262 78, 322 100, 376 152" fill="none" stroke="#1d1b18" stroke-width="2.2" marker-end="url(#arrG)"/><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.8s" begin="0.00s" repeatCount="indefinite" path="M200 100 C 262 78, 322 100, 376 152"/></circle><circle r="4" fill="#4caf50" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M200 100 C 262 78, 322 100, 376 152"/></circle><g><rect x="222.5" y="67" width="125" height="22" rx="11" fill="#fbf7f1" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="285" y="82" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1b18">visitors arrive</text></g><path d="M245 296 C 345 296, 425 222, 543 224" fill="none" stroke="#d0683a" stroke-width="16" opacity="0.20" stroke-linecap="round"/>
+<path d="M245 296 C 345 296, 425 222, 543 224" fill="none" stroke="#d0683a" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#arrR)"/><circle r="5" fill="#d0683a" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" path="M245 296 C 345 296, 425 222, 543 224"/></circle><circle r="5" fill="#d0683a" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="-0.87s" repeatCount="indefinite" path="M245 296 C 345 296, 425 222, 543 224"/></circle><circle r="5" fill="#d0683a" stroke="#1d1b18" stroke-width="1"><animateMotion dur="2.6s" begin="-1.74s" repeatCount="indefinite" path="M245 296 C 345 296, 425 222, 543 224"/></circle><g><rect x="328" y="227" width="104" height="22" rx="11" fill="#fdeeda" stroke="#1d1b18" stroke-width="1.3"/>
+<text x="380" y="242" text-anchor="middle" font-size="11.5" font-weight="700" fill="#74391a">exec session</text></g><text x="400" y="418" text-anchor="middle" class="cap">kubectl exec puts your shell inside the container — the prompt proves it: root@my-nginx:/#</text></svg>
