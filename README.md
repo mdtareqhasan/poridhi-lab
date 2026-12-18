@@ -11,6 +11,12 @@ Hands-on labs for learning about Gemini CLI, Code Assist, and AI coding-agent se
 | [Lab 05: Repository Security & Prompt Injection Defense](labs/05-repository-security/) | Inspect repository risks, apply fixes, and verify them with an audit | Beginner | 120 minutes |
 | [Lab 06: Gemini in GitHub Actions: CI/CD Security](labs/06-github-actions-security/) | Review and safely configure an AI-powered CI workflow | Beginner | 120 minutes |
 
+### Kubernetes
+
+| Lab | Topic | Level | Estimated time |
+| --- | --- | --- | --- |
+| [Kubernetes Lab 01: Create and Execute Commands in a Pod](labs/kubernetes/01-create-and-execute-commands-in-a-pod/) | Create a Pod (imperative and declarative), verify it, and exec inside it | Beginner | 120 minutes |
+
 Start with Lab 01 and follow the course sequence. Lab 02 builds on the GitHub repository and security concepts introduced there; Lab 05 assumes Labs 01–04 are complete, and Lab 06 assumes Labs 01–05 are complete.
 
 ## Repository layout
