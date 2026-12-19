@@ -2,7 +2,7 @@
 
 > **Module:** Kubernetes · **Lab:** 01 · **Level:** Beginner · **Duration:** 120 min
 >
-> **Design variant: component edition** — same dark Poridhi theme as the main edition, with exact library component shapes (8U server rack, NGINX badge, boemska Pod/master/Kubernetes icons, anna User figure). Compare with the [main edition](../01-create-and-execute-commands-in-a-pod/README.md); animated diagrams (in [`images/`](./images/)) are embedded at each step below.
+> **Design variant: component edition** — same dark Poridhi theme as the main edition, with exact library component shapes (ei-au server front-panel, NGINX badge, boemska Pod/master/Kubernetes icons, developer figure). Compare with the [main edition](../01-create-and-execute-commands-in-a-pod/README.md); animated diagrams (in [`images/`](./images/)) are embedded at each step below.
 
 ## What is a Kubernetes Pod?
 

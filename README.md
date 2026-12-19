@@ -16,7 +16,8 @@ Hands-on labs for learning about Gemini CLI, Code Assist, and AI coding-agent se
 | Lab | Topic | Level | Estimated time |
 | --- | --- | --- | --- |
 | [Kubernetes Lab 01: Create and Execute Commands in a Pod](labs/kubernetes/01-create-and-execute-commands-in-a-pod/) | Create a Pod (imperative and declarative), verify it, and exec inside it | Beginner | 120 minutes |
-| [Kubernetes Lab 01 (component edition)](labs/kubernetes/01-create-and-execute-commands-in-a-pod-excalidraw/) | Same lab and dark theme, exact library component shapes (server rack, NGINX badge) for comparison | Beginner | 120 minutes |
+| [Kubernetes Lab 01 (component edition)](labs/kubernetes/01-create-and-execute-commands-in-a-pod-excalidraw/) | Same lab and dark theme, exact library component shapes (server front-panel, NGINX badge) for comparison | Beginner | 120 minutes |
+| [Kubernetes Lab 01 (Black & White edition)](labs/kubernetes/01-create-and-execute-commands-in-a-pod-bw/) | Same lab, monochrome black/grey/white dotted-board diagrams for comparison | Beginner | 120 minutes |
 
 Start with Lab 01 and follow the course sequence. Lab 02 builds on the GitHub repository and security concepts introduced there; Lab 05 assumes Labs 01–04 are complete, and Lab 06 assumes Labs 01–05 are complete.
 
