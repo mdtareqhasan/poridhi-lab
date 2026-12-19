@@ -2,7 +2,7 @@
 
 > **Module:** Kubernetes · **Lab:** 01 · **Level:** Beginner · **Duration:** 120 min
 >
-> Animated diagrams (in [`images/`](./images/)) are embedded at each step below — they switch dark/light with your theme (toggle glyph, top-right of each diagram).
+> Animated diagrams (in [`images/`](./images/)) are embedded at each step below — light by default, switchable with the theme toggle at the top-right of each diagram (also follows your system theme).
 
 ## What is a Kubernetes Pod?
 
@@ -12,10 +12,7 @@ Think of a Pod as a small house that can hold one or more containers (like rooms
 - **Storage:** They can share files
 - **Lifecycle:** They start and stop together
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/pod-house-dark.svg">
-  <img src="images/pod-house-light.svg" alt="A visitor opens yoursite.com; the request reaches the nginx container inside the Pod, inside a Worker node, inside the Cluster. The two containers in the Pod share network, storage and lifecycle.">
-</picture>
+![A visitor opens yoursite.com; the request reaches the nginx container inside the Pod, inside a Worker node, inside the Cluster. The two containers in the Pod share network, storage and lifecycle.](images/pod-house.svg)
 
 So a Pod is the **smallest unit you can deploy in Kubernetes**. You don't deploy containers directly — you deploy Pods!
 
@@ -48,10 +45,7 @@ Run the following command to create a Pod named `my-nginx` using the latest NGIN
 kubectl run my-nginx --image=nginx:latest --restart=Never --port=80
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/imperative-run-dark.svg">
-  <img src="images/imperative-run-light.svg" alt="You type kubectl run at your terminal; the command travels to the API Server, which creates the my-nginx Pod while it pulls the nginx image (ContainerCreating).">
-</picture>
+![You type kubectl run at your terminal; the command travels to the API Server, which creates the my-nginx Pod while it pulls the nginx image (ContainerCreating).](images/imperative-run.svg)
 
 **Explanation:**
 
@@ -94,10 +88,7 @@ Save and close the file, then apply it to create the Pod:
 kubectl apply -f my-pod.yaml
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/declarative-yaml-dark.svg">
-  <img src="images/declarative-yaml-light.svg" alt="The my-pod.yaml manifest in an editor, saved in git; kubectl apply sends it to the API Server, which creates the same my-nginx Pod as the imperative command.">
-</picture>
+![The my-pod.yaml manifest in an editor, saved in git; kubectl apply sends it to the API Server, which creates the same my-nginx Pod as the imperative command.](images/declarative-yaml.svg)
 
 **Manifest Breakdown:** Understanding this manifest is key to working with Kubernetes declaratively. The `apiVersion: v1` field specifies which version of the Kubernetes API we're using for Pod objects. The `kind: Pod` field tells Kubernetes what type of resource we're creating. Under `metadata`, we define the Pod's name, which is how we'll reference it later. The `spec` section is where the real definition lives — it describes the containers that should run within the Pod, including the container name, the image to use, and which ports the container will expose.
 
@@ -125,10 +116,7 @@ NAME       READY   STATUS    RESTARTS   AGE
 my-nginx   1/1     Running   0          12s
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/verify-get-pod-dark.svg">
-  <img src="images/verify-get-pod-light.svg" alt="kubectl get pod reports my-nginx Running with READY 1/1; the first look right after creation often shows ContainerCreating while the image pulls, and the second look shows Running — and visitors start getting pages.">
-</picture>
+![kubectl get pod reports my-nginx Running with READY 1/1; the first look right after creation often shows ContainerCreating while the image pulls, and the second look shows Running — and visitors start getting pages.](images/verify-get-pod.svg)
 
 **In the output:**
 
@@ -149,10 +137,7 @@ To open an interactive shell session inside the `my-nginx` Pod, use the `kubectl
 kubectl exec -it my-nginx -- /bin/sh
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/exec-inside-dark.svg">
-  <img src="images/exec-inside-light.svg" alt="kubectl exec opens a session that steps through into the Pod: your prompt changes to root@my-nginx:/#, inside the container that keeps serving visitors.">
-</picture>
+![kubectl exec opens a session that steps through into the Pod: your prompt changes to root@my-nginx:/#, inside the container that keeps serving visitors.](images/exec-inside.svg)
 
 **Command Explanation:**
 
@@ -175,10 +160,7 @@ nginx version: nginx/1.27.x
 
 This will display output showing the NGINX version, confirming that NGINX is properly installed and accessible within the container.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/inside-explore-dark.svg">
-  <img src="images/inside-explore-light.svg" alt="Inside the exec session: nginx -v answers from the container itself; ls shows the filesystem, ps aux shows the nginx master and worker processes, and /etc/nginx/ holds the configuration — then exit returns you to your host while the Pod keeps running.">
-</picture>
+![Inside the exec session: nginx -v answers from the container itself; ls shows the filesystem, ps aux shows the nginx master and worker processes, and /etc/nginx/ holds the configuration — then exit returns you to your host while the Pod keeps running.](images/inside-explore.svg)
 
 You can explore further by:
 
@@ -196,10 +178,7 @@ This will return you to your local terminal.
 
 ## Conclusion
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/recap-journey-dark.svg">
-  <img src="images/recap-journey-light.svg" alt="The whole lab in four moves: type kubectl run or apply a YAML manifest, the Pod is created running nginx, kubectl get pod verifies Running 1/1, and kubectl exec takes you inside to explore and exit.">
-</picture>
+![The whole lab in four moves: type kubectl run or apply a YAML manifest, the Pod is created running nginx, kubectl get pod verifies Running 1/1, and kubectl exec takes you inside to explore and exit.](images/recap-journey.svg)
 
 Through this hands-on lab, you've gained practical experience with fundamental Kubernetes Pod operations. You learned how to create Pods using both imperative commands for quick tasks and declarative YAML manifests for production-ready configurations. You verified Pod status using `kubectl get pod` to ensure your resources are running correctly. Most importantly, you learned how to execute commands inside Pods using `kubectl exec`, a skill that's essential for debugging and troubleshooting in real-world Kubernetes environments.
 
